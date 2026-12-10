@@ -1,0 +1,4 @@
+994a48b807ecf25920765171f3cfda903967f403cf8510e47eb49cb6ffb93a3b  PocketCC-Edge-0.3.0.zip
+d81a533c99d53015d416fe03687d9c8ef0c012c0379bf83b8b9b08c6d20c7e0a  PocketCC-Edge-0.3.0-source.zip
+0d813034abab1271a72a6bce3588054fa39f05824eb36617b80df3e3ba1caf1d  PocketCC-Android-0.3.0-test3.apk
+b797924462bf5226465bae468c4707b3f8712705d23583b4d33fd71baa438c6e  PocketCC-Android-0.3.0-test3-source.zip
