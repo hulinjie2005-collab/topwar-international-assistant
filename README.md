@@ -8,10 +8,12 @@
 
 | 平台 | 当前版本 | 安装包 | 对应源码 |
 | --- | --- | --- | --- |
-| Windows · Microsoft Edge | v0.3.0 | [Edge 扩展 ZIP](./PocketCC-Edge-0.3.0.zip?raw=true) | [Edge 源码 ZIP](./PocketCC-Edge-0.3.0-source.zip?raw=true) |
-| Android 8.0 及以上 | v0.3.0 测试 3 | [Android APK](./PocketCC-Android-0.3.0-test3.apk?raw=true) | [Android 源码 ZIP](./PocketCC-Android-0.3.0-test3-source.zip?raw=true) |
+| Windows · Microsoft Edge | v0.3.0 | [Edge 扩展 ZIP](./PocketCC-Edge-0.3.0.zip) | [Edge 源码 ZIP](./PocketCC-Edge-0.3.0-source.zip) |
+| Android 8.0 及以上 | v0.3.0 测试 3 | [Android APK](./PocketCC-Android-0.3.0-test3.apk) | [Android 源码 ZIP](./PocketCC-Android-0.3.0-test3-source.zip) |
 
-如果链接打开了 GitHub 文件页，点击页面上的 **Download raw file** 保存文件。[SHA-256 校验值](./SHA256SUMS.txt)可用于核对下载文件。
+点击上表的链接进入文件页，然后点击 **Download raw file** 保存单个文件。单文件下载报错时，可以下载整库 ZIP，解压后找到所需的安装包。 [下载整库 ZIP](https://github.com/hulinjie2005-collab/topwar-international-assistant/archive/refs/heads/main.zip)
+
+下载后可核对 [SHA-256 校验值](./SHA256SUMS.txt)。
 
 ## Edge 扩展
 
