@@ -1,76 +1,70 @@
 # 口袋奇兵国际版助手
 
-面向《口袋奇兵》国际版 H5 玩法的辅助工具，提供 Windows 上的 Microsoft Edge 扩展和 Android APK。两端共用 PocketCC 游戏内功能面板，按需开启日常领取、联盟协作、采集、打野、雷达及活动等功能。
+适用于《口袋奇兵》国际版 H5 的 **Android 助手**和 **Microsoft Edge 扩展**。两端共用 PocketCC 面板，可以按角色设置日常领取、联盟协作、采集、雷达和活动任务。
 
-本项目适配从 [国际版入口](https://online.567hcst.com/index.html) 进入、在 `h5.567hcst.com/index.html` 运行的游戏。请按平时的方式登录自己的区服和角色。
+从 [国际版入口](https://online.567hcst.com/index.html) 点「去玩」，按平时的方式登录自己的角色。本项目适配的游戏页面是 `h5.567hcst.com/index.html`。
 
-## 下载
+> **从 0.4 系列升级前请先检查任务开关。** v0.5.0 移除了「账号保护」和统一的「启动任务」按钮。面板加载后会按当前角色上次保存的勾选项运行。导入备份也会立即应用设置。建议先在旧版关闭暂时不用的任务，特别是消耗钻石、使用道具、兑换商品和自动分享的选项。
 
-| 平台 | 当前版本 | 安装包 | 对应源码 |
-| --- | --- | --- | --- |
-| Windows · Microsoft Edge | v0.3.0 | [Edge 扩展 ZIP](./PocketCC-Edge-0.3.0.zip) | [Edge 源码 ZIP](./PocketCC-Edge-0.3.0-source.zip) |
-| Android 8.0 及以上 | v0.3.0 测试 3 | [Android APK](./PocketCC-Android-0.3.0-test3.apk) | [Android 源码 ZIP](./PocketCC-Android-0.3.0-test3-source.zip) |
+## 下载 v0.5.0
 
-点击上表的链接进入文件页，然后点击 **Download raw file** 保存单个文件。单文件下载报错时，可以下载整库 ZIP，解压后找到所需的安装包。 [下载整库 ZIP](https://github.com/hulinjie2005-collab/topwar-international-assistant/archive/refs/heads/main.zip)
+| 使用场景 | 下载文件 | 打开方式 |
+| --- | --- | --- |
+| 安卓手机或平板，Android 8.0 及以上 | [Android APK](./PocketCC-Android-0.5.0.apk) | 在手机上打开安装 |
+| Windows 电脑，Microsoft Edge | [Edge 扩展 ZIP](./PocketCC-Edge-0.5.0.zip) | 解压后加载 `edge-extension` 文件夹 |
+| 查看代码或自行构建 | [安卓与 Edge 共用源码 ZIP](./PocketCC-0.5.0-source.zip) | 解压后阅读 `panel-src/README.md` 和 `android-app/README.md` |
 
-下载后可核对 [SHA-256 校验值](./SHA256SUMS.txt)。
+打开文件页后，点击 **Download raw file** 保存文件。也可在 [Releases](https://github.com/hulinjie2005-collab/topwar-international-assistant/releases) 中查找对应版本的附件。下载后可核对 [SHA-256 校验值](./SHA256SUMS.txt)。
 
-## Edge 扩展
+**遇到「页面加载错误」**，可以 [下载整个仓库 ZIP](https://github.com/hulinjie2005-collab/topwar-international-assistant/archive/refs/heads/main.zip)。先解压仓库，再找到上表中的文件。Edge 用户还需再解压一次 `PocketCC-Edge-0.5.0.zip`。
+
+## Android 安装与使用
+
+1. 下载 `PocketCC-Android-0.5.0.apk`，用手机的文件管理器打开。如果系统询问安装来源，请先确认文件来自本仓库，再按提示安装。
+2. 打开「口袋奇兵国际版助手」，点「去玩」，按平时的方式登录。首次使用请在助手内登录一次。入口页卡住时，点「菜单 → 直达游戏 H5 页」。
+3. 进入主城后，点顶部「面板」或右下角 PocketCC 图标。勾选需要的任务，取消勾选可停止对应任务。
+4. 系统返回键或侧边返回手势会优先收起菜单、面板或游戏弹窗。返回入口请点「菜单 → 返回游戏入口」。
+
+**更新已有版本**时，先导出设置，再直接打开新版 APK 覆盖安装。包名为 `local.pocketcc.intl`。如果提示签名不一致，请先核对安装来源。卸载会清除本机的助手设置和登录状态。
+
+### 屏幕常亮与省电
+
+在顶部「菜单」中可按需开启「保持屏幕常亮」和「低亮度省电模式」。两个选项默认关闭。开启低亮度模式后，游戏在前台闲置 1 分钟会将窗口亮度降至 5%。首次触摸或返回只恢复亮度，再次操作才会传给游戏。切到后台或回到入口页后恢复系统显示设置。
+
+## Edge 扩展安装与更新
 
 ### 首次安装
 
-1. 下载并解压 **Edge 扩展 ZIP**。在解压目录里找到 `edge-extension`，确认里面直接有 `manifest.json`。
-2. 在 Edge 地址栏输入 `edge://extensions`，开启「开发人员模式」，点「加载解压缩的扩展」并选择这个 `edge-extension` 文件夹。
-3. 从常用入口进入游戏，登录并进入角色主城。点 Edge 工具栏的扩展图标，打开「口袋奇兵国际版 · 联盟助手」。
-4. 在工具栏弹窗里点「打开 PocketCC 功能面板」。游戏页里的 PocketCC 浮动图标也可以开关面板。
+1. 解压 `PocketCC-Edge-0.5.0.zip`，把 `edge-extension` 文件夹放到长期保留的位置。打开文件夹应能直接看到 `manifest.json`。
+2. 在 Edge 地址栏输入 `edge://extensions`，打开「开发人员模式」，点击「加载解压缩的扩展」，选择上一步的 `edge-extension` 文件夹。
+3. 登录国际版，进入主城或大地图。在当前游戏标签页点工具栏里的「口袋奇兵国际版 · 联盟助手」，再点「打开 PocketCC 功能面板」。
+4. 点击游戏里的 PocketCC 浮动图标可收起或打开面板。要配置快捷键，在 `edge://extensions/shortcuts` 给「激活扩展」设置组合键。
 
-需要对照浏览器的菜单和按钮时，可查看 [Microsoft Edge 本地安装说明](https://learn.microsoft.com/microsoft-edge/extensions/getting-started/extension-sideloading)。
-
-### 设置键盘快捷键
-
-在 Edge 地址栏输入 `edge://extensions/shortcuts`，找到「口袋奇兵国际版 · 联盟助手」，给「激活扩展」设置一个组合键。在游戏标签页按这个组合键即可打开工具栏弹窗，再点「打开 PocketCC 功能面板」。
+工具栏弹窗可以查看联盟帮助、联盟礼物和邮件概览，也能打开背包或切换主城和大地图。要操作联盟帮助或礼物，请先在游戏里打开对应界面。
 
 ### 覆盖更新
 
-1. 将新版 ZIP 解压到临时位置。
-2. 将新版 `edge-extension` **里面**的文件及 `panel` 子文件夹复制到 Edge 原先加载的目录，选择替换同名文件。保留原加载目录的路径。
-3. 回到 `edge://extensions`，在原来的扩展卡片上点「重新加载」，再刷新游戏标签页。
-4. 重新打开工具栏弹窗，在右上角确认版本号。
+1. 把新版 ZIP 解压到临时目录，打开新版的 `edge-extension`。
+2. 把里面的文件和 `panel` 子文件夹复制到 Edge 原先加载的目录，替换同名文件。保留原目录路径。
+3. 在 `edge://extensions` 找到原扩展，点「重新加载」，然后刷新游戏标签页。打开工具栏弹窗，确认版本为 `v0.5.0`。
 
-## Android 安卓助手
+## 常用设置
 
-### 安装与登录
+- **任务开关**　首次使用时自动任务默认关闭。面板按玩家、联盟、活动、CQ26 印石、战斗和系统分组。建议先试一个任务，确认效果后再启用其他项目。收起面板后，已开启的任务仍可运行。
+- **自动重连**　在「系统设置 → 自动重连」中按需开启，调整重连间隔和连接超时。
+- **次元矿洞**　在「玩家设置 → 次元矿洞 → 采集规则」选择具体矿种或「不限矿种」。旧规则的第一格为空时，可点「刷新矿种」后重新选择。新增规则后需要重新勾选「次元矿洞」。
+- **旧版备份**　「玩家点赞」已移除，旧备份中的这一项会被跳过。
 
-1. 在安卓手机上下载 APK，或从电脑把 APK 传到手机。从手机的「下载」目录或文件管理器打开它。
-2. 如果系统要求允许安装此来源的应用，按提示对当前打开 APK 的浏览器或文件管理器授权，再返回安装页面。
-3. 安装后打开「口袋奇兵国际版助手」，点「去玩」，再按平时的方式登录。助手内的登录会话单独保存，首次打开时请在助手里登录一次。
-4. 进入角色主城后，点顶部「面板」或游戏画面里的 PocketCC 浮动图标。助手可以和原游戏 App 同时安装。
+### 把 Edge 设置导入安卓
 
-入口页跳转卡住时，可点顶部「菜单 → 直达游戏 H5 页」。需要回到入口时，点「菜单 → 返回游戏入口」。在游戏内使用系统返回键或侧边返回手势时，会优先收起当前打开的菜单、面板或弹窗。
+1. 在 Edge 游戏面板中打开「系统设置 → 设置备份」，点击「导出设置」。
+2. 把导出的 `pocketcc-*.json` 传到手机。备份包含任务开关和参数，登录状态、当日计数和运行记录留在原设备。
+3. 在安卓助手中登录对应角色，进入主城，打开「系统设置 → 设置备份 → 导入设置」，选择 JSON 文件。确认覆盖同名设置后，导入的任务开关立即生效。
 
-### 覆盖更新
+## 验证范围与许可
 
-下载新版 APK 后直接打开，按系统提示更新。旧版和新版使用相同包名及签名时，可覆盖安装。本仓库当前 APK 的包名为 `local.pocketcc.intl`，版本号为 `0.3.0-android.3`。如系统报告签名不一致，请先在旧版面板导出设置，再决定是否卸载重装。卸载会清除该 App 的本地设置和登录状态。 [Android 应用更新条件](https://developer.android.com/google/play/app-updates#how-android-handles-app-updates)
+v0.5.0 已通过 171 项本地测试和模拟游戏页面的桌面、移动端检查，安卓 APK 签名已校验。不同区服和限时活动仍需在实际游戏中确认。自动操作可能消耗资源，也可能带来账号风险，请根据游戏规则自行决定是否使用。
 
-## 使用游戏内功能
+功能面板改编自 **oldmanpushcart** 的 [PocketCC](https://github.com/oldmanpushcart/pocketcc)，以 [8a5c015](https://github.com/oldmanpushcart/pocketcc/tree/8a5c015955f759f1521f1443a6eaa3a6c2e2a0f9) 为基础，选取了截至 [ef7d8ac](https://github.com/oldmanpushcart/pocketcc/tree/ef7d8ac396967f8e756f95f425ed5d1c13d160e2) 的部分玩法和界面更新。国际版沿用游戏页面登录流程。原项目的入口及登录说明见上游仓库。
 
-面板按玩家、联盟、活动、CQ26 印石、战斗和系统分组。新装时自动任务默认关闭。第一次使用可先打开一个常用功能，在对应玩法开启时确认游戏内的实际效果，再开启其他功能。
-
-Edge 工具栏弹窗还可以查看联盟帮助、联盟礼物和邮件概览，也能打开背包或切换主城和大地图。需要操作游戏内的帮助或礼物按钮时，先在游戏里打开相应面板。
-
-### 将 Edge 设置导入安卓
-
-1. 在 Edge 游戏内的 PocketCC 面板里打开「系统设置 → 设置备份」，点「导出设置」。
-2. 将导出的 `pocketcc-*.json` 传到安卓手机。
-3. 在安卓助手登录对应角色、进入主城，打开 PocketCC 的「系统设置 → 设置备份 → 导入设置」。
-4. 选中 JSON 文件并确认同名设置的覆盖。备份包含功能开关和参数，登录状态、当日计数及运行记录各自保留在原设备上。
-
-## 验证情况
-
-Edge 扩展的上一版已有用户反馈可用。当前 v0.3.0 的六个设置页已在 Edge 本地测试环境打开。安卓测试 3 的安装包签名已校验，登录后的启动、返回手势和设置导入逻辑已有本地测试。各区服的活动开放情况和具体自动操作仍以游戏内结果为准。
-
-## 上游项目与许可
-
-游戏内功能面板及相关模块改编自 **oldmanpushcart** 的 [PocketCC](https://github.com/oldmanpushcart/pocketcc)，本项目基于 [上游提交 8a5c015](https://github.com/oldmanpushcart/pocketcc/tree/8a5c015955f759f1521f1443a6eaa3a6c2e2a0f9) 进行国际版适配。上游的原始入口及登录说明见原项目。本仓库的使用教程对应上面列出的国际版入口。
-
-项目沿用 **GNU GPL v3**，许可全文见 [LICENSE](./LICENSE)。两端的对应源码及各自的构建说明可在上面的下载表取得。
+项目沿用 [GNU GPL v3](./LICENSE)。本版本两端的对应源码及构建说明均收录在 [PocketCC-0.5.0-source.zip](./PocketCC-0.5.0-source.zip) 中。
